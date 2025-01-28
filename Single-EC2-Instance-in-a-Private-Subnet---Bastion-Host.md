@@ -43,9 +43,9 @@ Note that the EC2 instance that you will create in the public subnet (labeled as
 ![image](https://github.com/user-attachments/assets/732fa7d4-0310-4c04-a12e-0a0c95edf777)
 ## Test and Validation
 First add the EC2 key pair into your local ssh authentication agent using:
-ssh-add -K lab-002.pem (macos)
-ssh-add -c lab-002.pem (linux)
+`ssh-add -K lab-002.pem (macos)`
+`ssh-add -c lab-002.pem (linux)`
 Then connect to the EC2 instance A but with ssh agent forwarding enabled:
-ssh -A ec2-user@<public-IP of A>
+`ssh -A ec2-user@<public-IP of A>`
 Finally, from EC2 instance A ssh to the EC2 instance B using its private IP address:
-ssh <private-IP of B>
+`ssh <private-IP of B>`
