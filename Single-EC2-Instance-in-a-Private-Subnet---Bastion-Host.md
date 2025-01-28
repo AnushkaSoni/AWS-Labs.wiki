@@ -1,7 +1,7 @@
 ### Goal:
 The goal of this lab is to demonstrate how to access an EC2 instance launched in a private subnet using a bastion host.
 ### Step1: Create VPC
-Create a new VPC with the Name tag lab-002 and the IPv4 CIDR block 192.168.0.0/16.
+Create a new VPC with the Name tag my_vpc and the IPv4 CIDR block 192.168.0.0/16.
 ![image](https://github.com/user-attachments/assets/40eb805f-cd8e-48b9-a768-9f6c08737a08)
 ![image](https://github.com/user-attachments/assets/1191e1f7-e8c5-42a8-a7ee-51ac7feecdc9)
 ![image](https://github.com/user-attachments/assets/30a348cd-76a0-4a3b-9eff-4a79557fa8d6)
